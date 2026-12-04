@@ -3,7 +3,7 @@
 <div align="center"> 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Smooch+Sans&weight=100&size=37&pause=1000&color=247CD7&center=true&vCenter=true&width=435&lines=*+%5B+It+was+as+if+%2C+it+never+existed+at+all.+%5D;*+%5B+Read+Straw+To+INT+%5D;%22+What+you+see+is+what+you+get.+%22" alt="Typing SVG" /></a>
 
-[[[Straw Page]]](https://virenztrawpage.straw.page) . [[[Guns.Lol]]](https://guns.lol/virenzy)
+- . [[[Straw Page]]](https://virenztrawpage.straw.page) . -
 
 
 
